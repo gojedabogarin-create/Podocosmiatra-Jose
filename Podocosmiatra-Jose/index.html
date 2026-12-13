@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Podocosmiatra José | Cuidado de pies</title>
+  <meta name="description" content="Servicio de podocosmiatría. Agenda tu cita en línea o por WhatsApp.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <a href="#inicio" class="logo">Podocosmiatra<span>José</span></a>
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#agenda">Agendar cita</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+  <section id="inicio" class="hero">
+    <div class="hero-text">
+      <h1 class="gradient-text">Podocosmiatra José</h1>
+      <p>Cuida tus pies con tratamientos profesionales de higiene y estética para que se vean y se sientan de maravilla.</p>
+      <div class="hero-buttons">
+        <a data-whatsapp href="#" class="btn btn-primary">Escríbenos por WhatsApp</a>
+        <a href="#agenda" class="btn btn-outline">Agendar cita</a>
+      </div>
+    </div>
+  </section>
+  <section id="servicios" class="section">
+    <h2>Nuestros servicios</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>Pedicure clínico</h3>
+        <p>Limpieza profunda, retiro de callosidades y cuidado de uñas.</p>
+      </article>
+      <article class="card">
+        <h3>Uñas encarnadas</h3>
+        <p>Tratamiento para aliviar molestias y prevenir infecciones.</p>
+      </article>
+      <article class="card">
+        <h3>Pedicure estético</h3>
+        <p>Exfoliación, masaje relajante y esmaltado para lucir pies cuidados.</p>
+      </article>
+      <article class="card">
+        <h3>Tratamiento de hongos</h3>
+        <p>Valoración y tratamiento para mantener la salud de tus pies.</p>
+      </article>
+    </div>
+  </section>
+  <section id="agenda" class="section section-alt">
+    <h2>Agenda tu cita</h2>
+    <p class="section-sub">Elige un día y una hora disponibles, completa tus datos y envía la solicitud por WhatsApp.</p>
+    <div class="booking">
+      <div class="calendar">
+        <div class="cal-header">
+          <button type="button" id="prevMonth" aria-label="Mes anterior">&#8249;</button>
+          <h3 id="monthLabel"></h3>
+          <button type="button" id="nextMonth" aria-label="Mes siguiente">&#8250;</button>
+        </div>
+        <div class="cal-weekdays">
+          <span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span>
+        </div>
+        <div class="cal-days" id="calDays"></div>
+      </div>
+      <div class="booking-form">
+        <h3>Horarios disponibles</h3>
+        <p id="selectedDate" class="selected-date">Selecciona un día en el calendario</p>
+        <div id="timeSlots" class="time-slots"></div>
+        <form id="bookingForm">
+          <input type="text" id="name" placeholder="Nombre completo" required>
+          <input type="tel" id="phone" placeholder="Teléfono (WhatsApp)" required>
+          <input type="email" id="email" placeholder="Correo electrónico (opcional)">
+          <select id="service" required>
+            <option value="">Selecciona un servicio</option>
+            <option>Pedicure clínico</option>
+            <option>Uñas encarnadas</option>
+            <option>Pedicure estético</option>
+            <option>Tratamiento de hongos</option>
+            <option>Otro</option>
+          </select>
+          <textarea id="notes" rows="3" placeholder="Comentarios (opcional)"></textarea>
+          <button type="submit" class="btn btn-primary">Confirmar y enviar por WhatsApp</button>
+        </form>
+        <p id="bookingMsg" class="form-msg"></p>
+      </div>
+    </div>
+  </section>
+  <section id="contacto" class="section contact">
+    <h2>Contacto</h2>
+    <div class="contact-cards">
+      <a class="contact-card" data-whatsapp href="#">
+        WhatsApp
+        <small>+5491161180280</small>
+      </a>
+      <a class="contact-card" data-email href="#">
+        Email
+        <small>soliz1061@gmail.com</small>
+      </a>
+      <div class="contact-card">
+        Horario
+        <small>Lunes a Viernes, 17:00 - 20.00 Sábado, 9:00 – 18:00</small>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <p>&copy; 2026 Podocosmiatra José. Todos los derechos reservados.</p>
+  </footer>
+  <a data-whatsapp href="#" class="wa-float">💬 WhatsApp</a>
+  <script src="script.js"></script>
+</body>
+</html>
